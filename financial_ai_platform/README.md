@@ -62,7 +62,7 @@ Example `.env`:
 ```
 DB_HOST=localhost
 DB_PORT=3306
-DB_NAME=tudarco_sacco
+DB_NAME=samaki
 DB_USER=root
 DB_PASS=your_password
 DB_CHARSET=utf8mb4
